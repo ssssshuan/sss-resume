@@ -126,13 +126,15 @@ a, button { touch-action: manipulation; }
 .device-bar span { flex: 1; text-align: center; font-size: 12px; color: #8e8e93; margin-right: 60px; }
 .device-cap { text-align: center; font-size: 13px; color: #8e8e93; margin-top: 14px; }
 
-.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 40px 0; }
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 40px 0; }
 .metric { background: var(--dark-card); border-radius: var(--radius); padding: 28px 26px; border: 1px solid var(--dark-line); }
 .metric strong { font-size: 52px; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; display: block; line-height: 1; }
 .metric small { font-size: 18px; margin-left: 4px; font-weight: 500; }
 .metric span { display: block; color: #a1a1a6; font-size: 14px; margin-top: 10px; }
 
-.proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.proj-grid .pcard-wide { grid-column: 1 / -1; }
+.proj-grid .pcard-wide .dots { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
 .pcard { background: var(--dark-card); border-radius: var(--radius); padding: 26px; border: 1px solid var(--dark-line); }
 .pcard h3 { font-size: 17px; margin-bottom: 12px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -146,6 +148,19 @@ a, button { touch-action: manipulation; }
 
 .side-project { margin-top: 64px; padding-top: 64px; border-top: 1px solid var(--dark-line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 48px; align-items: center; }
 .device.small { box-shadow: none; }
+
+.comp-project { margin-top: 64px; padding-top: 64px; border-top: 1px solid var(--dark-line); }
+.comp-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 48px; align-items: end; margin-bottom: 24px; }
+.comp-head .kicker { margin-bottom: 12px; }
+.comp-head .h-lg { margin: 0; }
+.comp-head .meta { margin-top: 10px; }
+.comp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.comp-stats > div { background: var(--dark-card); border: 1px solid var(--dark-line); border-radius: var(--radius); padding: 18px 16px; }
+.comp-stats strong { display: block; font-size: 34px; font-weight: 700; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.comp-stats small { font-size: 14px; font-weight: 500; margin-left: 2px; }
+.comp-stats span { display: block; color: #a1a1a6; font-size: 12px; margin-top: 8px; line-height: 1.5; }
+.comp-card { padding: 28px 32px; }
+.comp-card .dots { margin-top: 4px; }
 
 /* ============ 轮播 ============ */
 .carousel { position: relative; overflow: hidden; aspect-ratio: var(--ar, 16/9); background: #000; touch-action: pan-y; }
@@ -250,6 +265,9 @@ a, button { touch-action: manipulation; }
 .lb-next { right: 6px; top: 50%; transform: translateY(-50%); }
 
 /* ============ 响应式 ============ */
+@media (max-width: 1000px) {
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 900px) {
   .edu, .proj-grid, .side-project, .award-grid, .stage-grid, .bento { grid-template-columns: 1fr; }
   .hero-grid { grid-template-columns: minmax(0, 1fr) 170px; gap: 32px; }
@@ -258,7 +276,7 @@ a, button { touch-action: manipulation; }
   .hl:nth-child(3) { padding-left: 0; border-left: 0; }
   .hl:nth-child(n+3) { border-top: 1px solid var(--line); }
   .honor-list { grid-template-columns: 1fr 1fr; }
-  .metrics { grid-template-columns: 1fr; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
   .skill.span2, .skill.span3 { grid-column: auto; }
   .skill.art { flex-direction: column; align-items: flex-start; gap: 10px; }
   .summary { grid-template-columns: 1fr; }
@@ -269,6 +287,10 @@ a, button { touch-action: manipulation; }
   .edu-facts { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 24px; }
   .award-grid .award h3 { min-height: 0; }
   .side-project { padding-top: 48px; margin-top: 48px; }
+  .comp-project { margin-top: 48px; padding-top: 48px; }
+  .comp-top { grid-template-columns: 1fr; gap: 24px; align-items: start; }
+  .comp-stats { grid-template-columns: repeat(2, 1fr); }
+  .proj-grid .pcard-wide .dots { grid-template-columns: 1fr; }
   .justify { grid-template-columns: .845fr 1.2725fr; }
   .justify figure:first-child { grid-column: 1 / -1; }
   .justify > * { height: auto; aspect-ratio: var(--ar); }
@@ -292,8 +314,10 @@ a, button { touch-action: manipulation; }
   .award { padding: 24px; }
   .award-head { flex-direction: column; gap: 16px; }
   .skill { padding: 24px; }
+  .comp-card { padding: 24px; }
   .metric { padding: 24px 22px; }
   .metric strong { font-size: 42px; }
+  .metrics { grid-template-columns: 1fr; }
   .papers { grid-template-columns: 1fr; }
   .honor-list { grid-template-columns: 1fr; }
   .contact-big { grid-template-columns: 1fr; gap: 24px; }

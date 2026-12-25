@@ -79,11 +79,11 @@
 <!-- ============ 项目（深色） ============ -->
 <section class="section dark" id="project">
   <div class="wrap">
-    <p class="kicker reveal">02 · 项目经历</p>
+    <p class="kicker reveal">02 · 项目与竞赛经历</p>
     <div class="project-intro">
       <h2 class="h-hero reveal blur">智臻质善</h2>
       <p class="h-sub reveal" style="--d:1">Agent 赋能的 FMEA 智能分析与辅助决策系统</p>
-      <p class="meta reveal" style="--d:2">项目负责人 ｜ 2026 – 至今 ｜ 面向中小制造企业，覆盖 DFMEA / PFMEA / EFMEA</p>
+      <p class="meta reveal" style="--d:2">项目负责人 ｜ 2026 – 至今 ｜ 2026.10 上线试点 ｜ 面向中小制造企业，覆盖 DFMEA / PFMEA / EFMEA</p>
       <div class="reveal" style="--d:3"><a class="btn-pill" href="https://fmea-cjlu.top" target="_blank" rel="noopener">访问线上系统 fmea-cjlu.top ↗</a></div>
     </div>
 
@@ -101,16 +101,17 @@
       <div class="metric reveal"><strong>≤ 10<small>分钟</small></strong><span>单份 FMEA 初稿编制时间</span></div>
       <div class="metric reveal" style="--d:1"><strong>12–24<small>倍</small></strong><span>相比传统人工编制的效率提升</span></div>
       <div class="metric reveal" style="--d:2"><strong>3<small>类</small></strong><span>支持 DFMEA / PFMEA / EFMEA，保留人工复核与签字</span></div>
+      <div class="metric reveal" style="--d:3"><strong>≈ 2<small>元</small></strong><span>AI 辅助分析单份边际成本（人工约 200–400 元/份）</span></div>
     </div>
 
     <div class="proj-grid">
-      <div class="pcard reveal">
-        <h3>我负责什么</h3>
+      <div class="pcard pcard-wide reveal">
+        <h3>我负责的内容</h3>
         <ul class="dots">
-          <li>需求拆解：梳理 FMEA 七步法流程、S/O/D 评分与 AP 规则</li>
-          <li>设计知识库字段与校验项</li>
-          <li>统筹团队分工与版本排期</li>
-          <li>组织需求评审、测试验收与试点反馈迭代</li>
+          <li><b>需求验证</b>：主导 60 家中小制造企业调研，通过聚类分析等数据分析方法，识别 93.3% 样本落在目标客户范围、仅 6.7% 使用专业 FMEA 软件，据此收敛出轻量化、可核查的产品定位与需求清单</li>
+          <li><b>产品定义</b>：拆解 AIAG-VDA 七步法为“信息录入—结构拆解—功能与失效识别—风险判定—措施生成—复核归档”6 步流程，定义 DFMEA / PFMEA / EFMEA 三类场景及 25 项核心操作、39 个功能页面，输出可交付产品方案并支撑开发验收</li>
+          <li><b>机制设计</b>：设计 12 类结构化知识库与“检索—约束—生成—校验”四段式流程，设置逐条审核门、S/O/D 评分与 AP 自动判定、20 字段校验及 AI 调用/审核日志，使模型仅负责表达、不负责发明内容，实现输出可追溯、可复核</li>
+          <li><b>技术统筹</b>：统筹 10 人团队按版本排期推进 Spring Boot 3 业务引擎与 FastAPI + CrewAI + LangChain AI 引擎落地，组织需求评审、测试验收与试点反馈迭代，交付 200+ REST 接口并推动质量业务规则与系统实现对齐</li>
         </ul>
       </div>
       <div class="pcard reveal" style="--d:1">
@@ -127,6 +128,34 @@
       <img src="assets/fmea-plan.jpg" alt="商业计划书摘要" loading="lazy">
       <figcaption>商业计划书 · 摘要（2 页）</figcaption>
     </figure>
+
+    <div class="comp-project">
+      <div class="comp-top">
+        <div class="comp-head reveal">
+          <p class="kicker">竞赛项目</p>
+          <h3 class="h-lg">数学建模与统计建模竞赛</h3>
+          <p class="meta">队长 ｜ 2026.04 – 2026.09 ｜ 4 个建模竞赛</p>
+        </div>
+        <div class="comp-stats reveal" style="--d:1">
+          <div><strong>4<small>篇</small></strong><span>论文按期定稿</span></div>
+          <div><strong>4<small>套</small></strong><span>可复现代码与结果数据包</span></div>
+          <div><strong>65<small>幅</small></strong><span>插图</span></div>
+          <div><strong>41<small>张</small></strong><span>表格</span></div>
+        </div>
+      </div>
+      <div class="pcard comp-card reveal" style="--d:2">
+        <h3>团队统筹与交付</h3>
+        <ul class="dots">
+          <li><b>团队统筹</b>：担任队长，带领另外 2 名队员完成 4 个建模竞赛，负责目标拆解、任务分工、进度推进和版本合并；本人承担建模、编程、数据处理、图表制作和论文修改，另外 2 名队员负责论文撰写，4 篇论文均按期提交</li>
+          <li><b>建模求解</b>：4 个项目均采用“数据清洗—特征工程—模型构建—验证评估—结果解释”的技术路线，形成可复用的建模方法体系。在数据层，完成缺失值与异常值处理、特征构造和变量筛选；在模型层，综合使用统计检验、回归分析、随机森林、XGBoost、LightGBM、聚类和分位数回归；在解释层，使用 LASSO、倾向性评分匹配、SHAP、部分依赖图与列线图进行变量选择和可解释分析；在决策层，使用线性规划、两阶段随机规划、0-1 整数规划、贪心迭代与完全枚举进行方案寻优，并通过交叉验证和敏感性分析检验稳健性。成果上，主导完成 4 套建模方案及对应的结果分析，每套方案都形成可复现的代码、结果数据和图表，各项模型按照任务对应的指标完成量化评估，支撑 4 篇论文的核心论证</li>
+          <li><b>编程实现</b>：以 Python、MATLAB、SPSS 为主，完成数据清洗、指标筛选、模型训练、优化求解与结果输出，使用 PuLP、HiGHS、LightGBM、XGBoost、scikit-learn 等工具，并用 R 对关键统计结果做交叉复核；形成 4 套可复现代码与结果数据包，包含 5 份结果工作簿和 14 个程序文件</li>
+          <li><b>图表产出</b>：围绕 4 个项目累计设计并制作 65 幅插图、41 张表，将模型结果转化为模型评估图、预测对比图、参数敏感性分析图、成本与资源配置图等，统一图表口径和论文排版，帮助读者快速理解核心结论</li>
+          <li><b>AI 辅助提效</b>：使用 AI 辅助方法梳理、代码调试、结果校验与图表优化，对公式、程序输出和关键数值进行人工复核、交叉验证与必要复算，缩短建模和编程迭代周期，确保结果可追溯</li>
+          <li><b>论文修订</b>：负责论文中模型、算法、结果与图表部分的修改和统稿衔接，配合 2 名论文撰写队员完成多轮修订、格式校验与版本合并，推动 4 篇论文按期定稿</li>
+          <li><b>交付成果</b>：形成论文 4 篇、可复现代码与结果数据包 4 套、插图 65 幅/表 41 张；获从省级到国家级多项奖项，详见下“奖项与证书”</li>
+        </ul>
+      </div>
+    </div>
 
     <div class="side-project">
       <div class="reveal">
@@ -208,33 +237,33 @@
     <h2 class="h-hero reveal blur">懂质量，也能把它做进系统。</h2>
     <div class="bento">
       <div class="skill span2 reveal">
-        <h3>质量工具</h3>
-        <div class="chips light"><span>FMEA 七步法</span><span>S/O/D 评分</span><span>AP 规则</span><span>控制计划</span><span>PPAP / APQP</span></div>
-        <p>在项目中把 FMEA 七步法、S/O/D 评分与 AP 规则落到系统需求中，梳理风险识别规则、控制计划联动逻辑及 PPAP/APQP 相关字段，形成规则清单与需求文档；在数模竞赛中借用质量管理的流程化思想：先定义问题与指标，再建模验证、复盘迭代。</p>
+        <h3>质量工具与体系</h3>
+        <div class="chips light"><span>质量五大工具</span><span>ISO 9001 过程方法</span><span>PDCA</span><span>风险思维</span><span>持续改进</span><span>FMEA 七步法</span><span>S/O/D 评分</span><span>AP 规则</span><span>控制计划</span><span>PPAP / APQP</span></div>
+        <p>熟悉质量五大工具、ISO 9001 过程方法、PDCA、风险思维与持续改进思想；项目中应用 FMEA 七步法、S/O/D 评分与 AP 规则，参与梳理风险识别规则、控制计划联动逻辑及 PPAP/APQP 相关字段，输出规则清单与需求文档；数模竞赛中按 ISO 9001 过程方法先定义问题与指标，再建模验证、复盘迭代，以 PDCA 的思想提升分析过程规范性。</p>
       </div>
       <div class="skill reveal" style="--d:1">
         <h3>AI 应用</h3>
-        <div class="chips light"><span>Codex</span><span>Claude Code</span><span>DeepSeek Harness</span><span>Skill / MCP</span></div>
-        <p>能完成本地部署、API 接入与基础模型微调。在项目和竞赛中用 AI 辅助需求梳理、代码调试、Agent 流程设计和建模路线比较，把精力放在模型选择、假设检验与结果解释上。</p>
+        <div class="chips light"><span>Codex</span><span>Claude Code</span><span>dsh</span><span>Skill / MCP</span></div>
+        <p>能完成本地部署、API 接入与基础模型微调，会使用 Codex、Claude Code、dsh 等 Agent 及 Skill、MCP 扩展工作流。用 AI 搭建过运动姿态分析静态网页小工具；在 FMEA 项目中用 AI 辅助需求梳理、代码调试、Agent 流程设计与开发文档整理；在数模竞赛中用 AI 辅助编程和建模思路梳理，用 AI 快速比较建模路线、生成和调试代码，把精力放在模型选择、假设检验、结果解释与论文表达上，而不是花在编程调试与试错上。</p>
       </div>
       <div class="skill reveal">
         <h3>数字化理解</h3>
         <div class="chips light"><span>FastAPI</span><span>Spring Boot</span><span>MySQL</span><span>向量检索</span><span>Agent 工作流</span></div>
-        <p>参与全栈与 Agent 开发，能阅读技术文档并与开发协作；参与知识库/向量检索流程梳理及 Agent 辅助生成与审核流程设计，支撑 FMEA 知识检索、案例推荐和条目生成。</p>
+        <p>在项目中参与全栈与 Agent 开发，会运用 FastAPI、Spring Boot、MySQL、向量检索与 Agent 工作流，能阅读技术文档并与开发协作；参与需求拆解、知识库/向量检索流程梳理及 Agent 辅助生成与审核流程设计，支撑 FMEA 知识检索、案例推荐和条目生成落地。</p>
       </div>
       <div class="skill reveal" style="--d:1">
         <h3>数据分析</h3>
         <div class="chips light"><span>主成分分析</span><span>聚类分析</span><span>机器学习</span><span>预测模型</span></div>
-        <p>对 FMEA 项目使用数据进行量化分析；在数模竞赛数据题中完成数据清洗、指标构建、建模求解与结果解释。</p>
+        <p>具备数学建模与统计分析能力，使用主成分分析、聚类分析、机器学习与预测模型等方法，对 FMEA 项目使用数据进行量化分析，并在数模竞赛数据题中完成数据清洗、指标构建、建模求解与结果解释。</p>
       </div>
       <div class="skill reveal" style="--d:2">
         <h3>编程技术</h3>
-        <div class="chips light"><span>Python</span><span>MATLAB</span><span>SPSS</span><span>Minitab</span></div>
-        <p>用于数据预处理、统计分析、图表绘制与数学建模计算，支撑 FMEA 数据整理与结果表达。</p>
+        <div class="chips light"><span>Python</span><span>MATLAB</span><span>SPSS</span><span>Minitab</span><span>R</span></div>
+        <p>具备 Python、MATLAB、SPSS、Minitab 基础，能用于数据清洗、统计分析、绘图与数学建模计算；在项目和数模竞赛中完成数据预处理、统计分析与图表绘制，支撑 FMEA 数据整理、建模计算与结果表达。</p>
       </div>
       <div class="skill span3 art reveal">
         <h3>艺术素养</h3>
-        <p>钢琴十级，长期练习形成较强的专注力与自我管理能力；凭借音乐特长进入校艺术团并成为核心执委，具备跨团队协调与抗压能力，以及一定的音乐审美与创造能力。</p>
+        <p>钢琴十级，长期练习形成较强的专注力与自我管理能力；凭借音乐特长进入校艺术团并成为核心执委，参与统筹日常训练、展演组织与赛事保障，具备跨团队协调与抗压能力，并具有一定音乐审美与创造能力。</p>
       </div>
     </div>
   </div>

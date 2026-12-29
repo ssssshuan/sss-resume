@@ -176,7 +176,8 @@ a, button { touch-action: manipulation; }
 
 /* ============ 奖项 ============ */
 .award { background: var(--white); border-radius: var(--radius); padding: 32px; }
-.award-wide { margin-top: 40px; }
+.award-wide { margin-top: 40px; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); gap: 32px; align-items: center; }
+.award-wide .award-head { margin-bottom: 0; }
 .award-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; margin-bottom: 24px; }
 .level { font-size: 13px; font-weight: 600; letter-spacing: .06em; color: #2997ff; }
 .level.gold { color: var(--gold); }
@@ -286,6 +287,7 @@ a, button { touch-action: manipulation; }
   .footer { padding-top: 80px; }
   .edu-facts { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 24px; }
   .award-grid .award h3 { min-height: 0; }
+  .award-wide { grid-template-columns: 1fr; gap: 24px; }
   .side-project { padding-top: 48px; margin-top: 48px; }
   .comp-project { margin-top: 48px; padding-top: 48px; }
   .comp-top { grid-template-columns: 1fr; gap: 24px; align-items: start; }
